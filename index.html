@@ -6,6 +6,7 @@
     <meta name="theme-color" content="#07172b">
     <meta name="description" content="The Frame — وجهة سياحية وثقافية وترفيهية تحتفي بالتراث السينمائي المصري.">
     <title>The Frame | حيث تتحول السينما المصرية إلى تجربة</title>
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
@@ -14,31 +15,31 @@
         <a class="brand" href="#home">The Frame<small>TOURISM · ENTERTAINMENT ·
                     CINEMA</small></a>
         <button
-          class="nav-toggle"
+          class="nav-toggle navbar-toggler"
           type="button"
-          aria-label="فتح القائمة"
+          aria-label="تبديل قائمة التنقل"
           aria-expanded="false"
           aria-controls="site-navigation"
+          data-bs-toggle="collapse"
+          data-bs-target="#site-navigation"
         >
-          <span></span>
-          <span></span>
-          <span></span>
+          <span class="navbar-toggler-icon"></span>
         </button>
-        <div class="nav-menu" id="site-navigation">
+        <div class="nav-menu collapse navbar-collapse" id="site-navigation">
           <nav class="navlinks" aria-label="التنقل الرئيسي">
             <a href="#about">عن المشروع</a>
             <a href="#services">الخدمات</a>
             <a href="#location">الموقع</a>
             <a href="#survey">استطلاع الرأي</a>
           </nav>
-          <a class="nav-cta" href="#services">اكتشف التجربة</a>
+          <a class="nav-cta btn" href="#services">اكتشف التجربة</a>
         </div>
       </div>
     </header>
     <main>
       <section class="hero" id="home">
         <video autoplay muted loop playsinline preload="metadata"
-                poster="assets/project-location.jpg">
+                poster="assets/The-Frame-bg.png">
           <source src="assets/فيديو تعريفي.mp4" type="video/mp4">
         </video>
         <div class="container hero-content">
@@ -48,7 +49,7 @@
                     الزائر بكل تفاصيلها.</p>
           <div class="hero-actions">
             <a class="btn" href="#services">استكشف الخدمات</a>
-            <a class="btn-outline"
+            <a class="btn btn-outline-light"
                         href="#project-film">شاهد الفيلم الكامل</a>
           </div>
         </div>
@@ -262,7 +263,7 @@
             <p>الفيلم الكامل الذي يقدم تصور المشروع بصوته ومشاهده.</p>
           </div>
           <div class="film-frame">
-            <video controls preload="metadata" poster="assets/project-location.jpg">
+            <video controls preload="metadata" poster="assets/The-Frame-bg.png">
               <source src="assets/فيديو المشروع الكامل.mp4" type="video/mp4">عذرًا، لا يدعم متصفحك تشغيل
                         الفيديو.
                     </video>
@@ -326,6 +327,7 @@
     <a class="back-to-top" href="#home" aria-label="العودة إلى الأعلى" aria-hidden="true">
       <span aria-hidden="true">↑</span>
     </a>
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
     <script src="script.js" defer></script>
   </body>
 </html>

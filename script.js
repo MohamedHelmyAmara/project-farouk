@@ -15,20 +15,11 @@ document.querySelectorAll('.service').forEach((item) => {
 
 const navToggle = document.querySelector('.nav-toggle');
 const navMenu = document.querySelector('.nav-menu');
+const navCollapse = bootstrap.Collapse.getOrCreateInstance(navMenu, { toggle: false });
 
 function closeNavMenu() {
-  navToggle.setAttribute('aria-expanded', 'false');
-  navToggle.setAttribute('aria-label', 'فتح القائمة');
-  navMenu.classList.remove('is-open');
+  navCollapse.hide();
 }
-
-navToggle.addEventListener('click', () => {
-  const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
-
-  navToggle.setAttribute('aria-expanded', String(!isOpen));
-  navToggle.setAttribute('aria-label', isOpen ? 'فتح القائمة' : 'إغلاق القائمة');
-  navMenu.classList.toggle('is-open', !isOpen);
-});
 
 navMenu.querySelectorAll('a').forEach((link) => {
   link.addEventListener('click', closeNavMenu);
