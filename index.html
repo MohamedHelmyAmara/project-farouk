@@ -1,40 +1,331 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#07172b"><meta name="description" content="The Frame — وجهة سياحية وثقافية وترفيهية تحتفي بالتراث السينمائي المصري.">
-<title>The Frame | حيث تتحول السينما المصرية إلى تجربة</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700&display=swap');
-:root{--navy:#07172b;--navy2:#0d2540;--gold:#d8b36a;--gold2:#f0d99d;--cream:#f7f0e3;--ink:#182335;--muted:#aeb9c6;--wine:#792d42;--line:rgba(216,179,106,.24);--shadow:0 24px 70px rgba(0,0,0,.28)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:#fff;font-family:'Cairo',sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(1160px,92%);margin:auto}.topbar{position:absolute;top:0;right:0;left:0;z-index:10;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.12)}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:'Playfair Display',serif;font-size:27px;letter-spacing:.5px;color:var(--gold2);font-weight:700}.brand small{display:block;font:10px 'Cairo';letter-spacing:2px;color:#d7dce3;text-align:center}.navlinks{display:flex;gap:22px;align-items:center;font-size:13px;color:#e6eaf0}.navlinks a:hover{color:var(--gold2)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 20px;border-radius:999px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#111b29;font-weight:800;border:0;cursor:pointer;box-shadow:0 8px 25px rgba(216,179,106,.18)}.hero{position:relative;min-height:94vh;display:flex;align-items:end;overflow:hidden;background:linear-gradient(0deg,rgba(4,13,26,.96),rgba(4,13,26,.12) 55%,rgba(4,13,26,.3))}.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#07172b 0%,rgba(7,23,43,.12) 68%,rgba(7,23,43,.4));z-index:-1}.hero-content{padding:190px 0 85px;max-width:780px}.eyebrow{color:var(--gold2);letter-spacing:3px;font-size:12px;font-weight:800}.hero h1{font-size:clamp(42px,7vw,82px);line-height:1.12;margin:14px 0;color:#fff}.hero h1 span{color:var(--gold2);font-family:'Playfair Display',serif;direction:ltr;display:inline-block}.hero p{font-size:clamp(15px,2vw,19px);line-height:2;color:#e0e6ed;max-width:680px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn-outline{border:1px solid rgba(240,217,157,.65);color:#fff;background:rgba(8,22,40,.45);padding:10px 20px;border-radius:999px;font-weight:700}.scrollhint{position:absolute;bottom:24px;left:4%;font-size:11px;color:#c5ced8;letter-spacing:2px}.section{padding:92px 0}.section.light{background:var(--cream);color:var(--ink)}.section-head{max-width:720px;margin-bottom:34px}.section-head.center{text-align:center;margin:0 auto 42px}.kicker{font-size:11px;color:var(--gold);font-weight:900;letter-spacing:2px}.light .kicker{color:#96713a}.section h2{font-size:clamp(30px,4vw,48px);line-height:1.3;margin:8px 0 14px}.section-head p{line-height:2;color:#aeb9c6;margin:0}.light .section-head p{color:#657080}.intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center}.intro-copy p{line-height:2.15;color:#d4dce5}.quote{border-right:3px solid var(--gold);padding:8px 20px;margin-top:24px;color:var(--gold2);font-weight:700;line-height:1.9}.stat-card{padding:28px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#102b49,#091a30);box-shadow:var(--shadow)}.stat-card strong{font:700 46px 'Playfair Display';color:var(--gold2);display:block}.stat-card span{color:#d6deea;font-size:13px}.stat-row{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}.stat-mini{padding:17px;border-radius:16px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08)}.stat-mini b{display:block;color:var(--gold2);font-size:21px}.services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.service{border:1px solid rgba(216,179,106,.22);border-radius:18px;background:#0b2038;overflow:hidden;transition:.25s}.service[open]{border-color:var(--gold);box-shadow:0 15px 35px rgba(0,0,0,.2)}.service summary{list-style:none;cursor:pointer;padding:20px 22px;display:flex;align-items:center;gap:16px}.service summary::-webkit-details-marker{display:none}.num{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;background:rgba(216,179,106,.13);color:var(--gold2);font-weight:900;flex:none}.service-title{font-size:17px;font-weight:800;flex:1}.plus{color:var(--gold2);font-size:24px;transition:.2s}.service[open] .plus{transform:rotate(45deg)}.service-body{padding:0 22px 22px 78px;color:#cbd5df;line-height:2}.service-body p{margin:0 0 15px}.service-body video{width:100%;border-radius:14px;background:#000;max-height:380px}.video-label{font-size:11px;color:var(--gold2);margin:13px 0 8px;font-weight:800}.service-note{font-size:12px;color:#8fa0b3;margin-top:8px}.feature-band{background:linear-gradient(120deg,#0e2a48,#07172b);padding:70px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{padding:24px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.035)}.feature .symbol{font-size:25px;color:var(--gold2)}.feature h3{margin:10px 0 6px;font-size:17px}.feature p{color:#aeb9c6;line-height:1.9;font-size:13px;margin:0}.project-film{background:#050e1b}.film-frame{border:1px solid var(--line);border-radius:24px;padding:12px;background:#0b1c31;box-shadow:var(--shadow)}.film-frame video{display:block;width:100%;border-radius:16px;max-height:650px;background:#000}.location-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.location-image{width:100%;display:block;border-radius:20px;border:2px solid var(--gold);box-shadow:var(--shadow)}.location-copy p{color:#657080;line-height:2}.location-meta{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.pill{padding:8px 13px;border-radius:999px;background:#eee3cf;color:#69502b;font-size:12px;font-weight:800}.survey-wrap{display:grid;grid-template-columns:.7fr 1.3fr;gap:26px;align-items:stretch}.survey-aside{background:linear-gradient(145deg,#102b49,#091a30);padding:30px;border-radius:22px;border:1px solid var(--line)}.survey-aside p{color:#c4cfda;line-height:2}.form-box{background:#fff;border-radius:22px;overflow:hidden;min-height:650px;box-shadow:var(--shadow)}.form-box iframe{width:100%;height:650px;border:0}.full-video{background:linear-gradient(130deg,#132d49,#07172b)}.footer{padding:35px 0;border-top:1px solid var(--line);background:#050f1d}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap;color:#aab7c5;font-size:12px}.footer .brand{font-size:22px}.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
-@media(max-width:800px){.navlinks{display:none}.hero{min-height:82vh}.hero-content{padding:150px 0 70px}.intro-grid,.location-grid,.survey-wrap{grid-template-columns:1fr}.services-grid{grid-template-columns:1fr}.feature-grid{grid-template-columns:1fr}.service-body{padding:0 18px 20px}.section{padding:70px 0}.form-box,.form-box iframe{min-height:680px;height:680px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{transition:none}}
-</style></head>
-<body>
-<header class="topbar"><div class="container nav"><a class="brand" href="#home">The Frame<small>TOURISM · ENTERTAINMENT · CINEMA</small></a><nav class="navlinks"><a href="#about">عن المشروع</a><a href="#services">الخدمات</a><a href="#location">الموقع</a><a href="#survey">استطلاع الرأي</a></nav><a class="nav-cta" href="#services">اكتشف التجربة</a></div></header>
-<main>
-<section class="hero" id="home"><video autoplay muted loop playsinline preload="metadata" poster="assets/project-location.jpg"><source src="assets/فيديو تعريفي.mp4" type="video/mp4"></video><div class="container hero-content"><div class="eyebrow">وجهة تحتفي بذاكرة السينما المصرية</div><h1>كل حكاية لها<br><span>إطارها الخاص</span></h1><p>ادخل إلى عالم تتحول فيه السينما المصرية من مشاهد على الشاشة إلى تجربة ثقافية وفنية وترفيهية يعيشها الزائر بكل تفاصيلها.</p><div class="hero-actions"><a class="btn" href="#services">استكشف الخدمات</a><a class="btn-outline" href="#project-film">شاهد الفيلم الكامل</a></div></div><div class="scrollhint">اكتشف الحكاية ↓</div></section>
-<section class="section" id="about"><div class="container intro-grid"><div class="intro-copy reveal"><div class="kicker">THE IDEA</div><h2>حين تصبح السينما وجهةً سياحية</h2><p>تقوم فكرة مشروع <b>The Frame</b> على إنشاء وجهة سياحية وترفيهية وثقافية متكاملة في مصر، توظّف التراث السينمائي المصري بوصفه أحد عناصر الجذب السياحي والثقافي، وتحوله إلى تجربة تفاعلية تعكس الهوية الحضارية والفنية لمصر.</p><p>يعتمد المشروع على مناطق وبيئات مستوحاة من عوالم السينما المصرية ومراحل تطورها، من خلال شوارع وميادين وديكورات تحاكي فترات تاريخية واجتماعية مختلفة، إلى جانب مرافق وأنشطة تجمع بين المعرفة والإبداع والترفيه.</p><div class="quote">ليست السينما مجرد حكايات نشاهدها؛ بل ذاكرة نعيشها وتجربة نصنعها.</div></div><div class="reveal"><div class="stat-card"><div class="kicker">THE FRAME EXPERIENCE</div><strong>9</strong><span>خدمات وتجارب رئيسية</span><div class="stat-row"><div class="stat-mini"><b>ثقافة</b><span>حفظ التراث السينمائي</span></div><div class="stat-mini"><b>فن</b><span>إبداع ومواهب</span></div><div class="stat-mini"><b>ترفيه</b><span>تجارب تفاعلية</span></div><div class="stat-mini"><b>سياحة</b><span>منتج سياحي متنوع</span></div></div></div></div></div></section>
-<section class="section light" id="services"><div class="container"><div class="section-head center"><div class="kicker">DISCOVER OUR WORLD</div><h2>تجارب صُممت لتُعاش</h2><p>اختر إحدى الخدمات لعرض نبذتها ومشاهدة الفيديو الخاص بها. جميع الأوصاف مستندة إلى سكربت المشروع.</p></div><div class="services-grid">
-<details class="service"><summary><span class="num">01</span><span class="service-title">المتحف السينمائي المصري</span><span class="plus">＋</span></summary><div class="service-body"><p>يهدف المتحف إلى توثيق تاريخ السينما المصرية والحفاظ على مقتنياتها الفنية، من خلال أقسام تتيح للزوار التعرف على تاريخ الأفلام والفنانين وكواليس صناعة السينما. ويضم ملبوسات وأزياء الفنانين والمغنين، ومقتنيات أشهر الأفلام والمسلسلات، والبوسترات والصحف والمجلات، وغرفة لكواليس الأفلام، وركنًا لذكريات الفنانين.</p><div class="video-label">فيديو تجربة المتحف</div><video controls preload="metadata"><source src="assets/متحف السينما.mp4" type="video/mp4"></video></div></details>
-<details class="service"><summary><span class="num">02</span><span class="service-title">شارع النجوم</span><span class="plus">＋</span></summary><div class="service-body"><p>يخصص الشارع لتكريم أبرز نجوم السينما المصرية من خلال تماثيل لشخصيات الفنانين، تحيط بها حواجز زجاجية للحفاظ عليها وإبرازها بصورة جمالية. ويوضع أسفل كل تمثال لوح تعريفي يتضمن اسم الفنان ونبذة عن حياته وأهم أعماله، إلى جانب رمز استجابة سريعة يتيح للزوار الاطلاع على معلومات وصور إضافية عن مسيرته الفنية.</p><div class="video-label">فيديو تجربة شارع النجوم</div><video controls preload="metadata"><source src="assets/شارع النجوم.mp4" type="video/mp4"></video></div></details>
-<details class="service"><summary><span class="num">03</span><span class="service-title">منطقة الطعام والمأكولات المصرية</span><span class="plus">＋</span></summary><div class="service-body"><p>تضم المنطقة منافذ متنوعة تعكس ثراء المطبخ المصري، وتشمل عربات طعام متنقلة تقدم أصنافًا من مختلف المحافظات، ومساحات مفتوحة لتناول الطعام بإطلالة على الأنشطة والعروض، ومقاهي بتصميمات مستوحاة من الأفلام المصرية القديمة، ومطاعم تقدم الأكلات الشعبية والتراثية.</p><div class="video-label">فيديو منطقة الطعام</div><video controls preload="metadata"><source src="assets/منطقه الطعام.mp4" type="video/mp4"></video></div></details>
-<details class="service"><summary><span class="num">04</span><span class="service-title">منطقة الأطفال</span><span class="plus">＋</span></summary><div class="service-body"><p>تقدم المنطقة أنشطة ترفيهية وتعليمية تساعد الأطفال على اكتشاف عالم السينما والفنون وتنمية قدراتهم الإبداعية، وتشمل استوديو للرسوم المتحركة، ومسرحًا للعرائس، وركنًا للتمثيل، وورشة للرسم والتلوين، ومسرحًا للظلال يقدم حكايات مستوحاة من القصص المصرية والتراث الشعبي.</p><div class="video-label">فيديو منطقة الأطفال</div><video controls preload="metadata"><source src="assets/منطقه الاطفال.mp4" type="video/mp4"></video></div></details>
-<details class="service"><summary><span class="num">05</span><span class="service-title">المسرح الرقمي</span><span class="plus">＋</span></summary><div class="service-body"><p>يقدم المسرح الرقمي تجارب مشاهدة حديثة تعتمد على تقنيات العرض والمؤثرات التفاعلية، ويشمل مسرح القبة الرقمية الذي يعرض مشاهد محيطية بزاوية 360 درجة، وتجربة سينمائية تفاعلية تعتمد على مقاعد متحركة ومؤثرات حسية متزامنة مع أحداث العرض.</p><div class="video-label">فيديو المسرح الرقمي</div><video controls preload="metadata"><source src="assets/السينما الرقميه.mp4" type="video/mp4"></video></div></details>
-<details class="service"><summary><span class="num">06</span><span class="service-title">معارض الفنانين والورش الفنية</span><span class="plus">＋</span></summary><div class="service-body"><p>توفر هذه المنطقة مساحات لعرض الأعمال الفنية وتنمية المهارات الإبداعية من خلال ورش الرسم والتصميم المستوحاة من الأفلام والشخصيات المصرية، وورش صناعة الديكور السينمائي، وورش تعليم التصوير والإخراج، وورش تصميم الملابس والمكياج السينمائي.</p><div class="video-label">فيديو المعارض والورش الفنية</div><video controls preload="metadata"><source src="assets/الورش.mp4" type="video/mp4"></video></div></details>
-<details class="service"><summary><span class="num">07</span><span class="service-title">متجر الهدايا والتذكارات السينمائية</span><span class="plus">＋</span></summary><div class="service-body"><p>يقدم المتجر منتجات وهدايا مستوحاة من تاريخ السينما المصرية وأشهر أفلامها ونجومها، مثل المجسمات الصغيرة للفنانين والميداليات والصور والبوسترات السينمائية، إلى جانب منتجات تذكارية تحمل تصميمات مستوحاة من الأفلام المصرية.</p><div class="video-label">فيديو متجر الهدايا</div><video controls preload="metadata"><source src="assets/متجر الهدايا.mp4" type="video/mp4"></video></div></details>
-<details class="service"><summary><span class="num">08</span><span class="service-title">سينما الهواء الطلق</span><span class="plus">＋</span></summary><div class="service-body"><p>توفر السينما مساحة مفتوحة لمشاهدة الأفلام تحت السماء من خلال شاشة عرض كبيرة ومقاعد مريحة، مع إمكانية تنظيم عروض ليلية للأفلام المصرية الكلاسيكية والحديثة، في تجربة تجمع بين الفن والترفيه والأجواء المفتوحة.</p><div class="video-label">فيديو سينما الهواء الطلق</div><video controls preload="metadata"><source src="assets/السينما المفتوحه.mp4" type="video/mp4"></video></div></details>
-<details class="service"><summary><span class="num">09</span><span class="service-title">قطار الحكايات</span><span class="plus">＋</span></summary><div class="service-body"><p>يعد قطار الحكايات تجربة ترفيهية تفاعلية يصطحب الزوار في رحلة داخل ممرات وكهوف مصممة سينمائيًا، تعرض مشاهد شهيرة من الأفلام والمسلسلات المصرية القديمة والحديثة، باستخدام المجسمات والديكورات والمؤثرات الصوتية والبصرية لإعادة تجسيد أجواء تلك المشاهد.</p><div class="video-label">فيديو قطار الحكايات</div><video controls preload="metadata"><source src="assets/قطار الحكايات.mp4" type="video/mp4"></video></div></details>
-</div></div></section>
-<section class="feature-band"><div class="container"><div class="section-head"><div class="kicker">MORE THAN ENTERTAINMENT</div><h2>تجربة متكاملة تراعي الزائر</h2><p>يتضمن التصور مجموعة من التسهيلات المقترحة لدعم سهولة الزيارة وراحة الزوار.</p></div><div class="feature-grid"><article class="feature"><div class="symbol">✦</div><h3>سهولة الوصول والتنقل</h3><p>مداخل ومخارج واضحة، ومواقف للسيارات والحافلات، وممرات داخلية ولوحات إرشادية.</p></article><article class="feature"><div class="symbol">✧</div><h3>إتاحة وراحة</h3><p>منحدرات وممرات مناسبة، ودورات مياه مهيأة، وأماكن جلوس واستراحة ومرافق للأمهات والأطفال.</p></article><article class="feature"><div class="symbol">◈</div><h3>خدمات إرشادية وتقنية</h3><p>مكتب استقبال وخرائط ومرشدون، ومعلومات بلغات متعددة، ورموز QR وشاشات إلكترونية.</p></article><article class="feature"><div class="symbol">◇</div><h3>الحجز والدفع</h3><p>تصور لإتاحة حجز التذاكر والعروض إلكترونيًا، ووسائل دفع متنوعة وباقات تجمع أكثر من نشاط.</p></article><article class="feature"><div class="symbol">✧</div><h3>الأمن والسلامة</h3><p>أفراد أمن، ونقاط إسعافات أولية، وأنظمة مراقبة، ولوحات لتعليمات السلامة ومخارج الطوارئ.</p></article><article class="feature"><div class="symbol">✦</div><h3>المجموعات السياحية</h3><p>تنظيم استقبال المجموعات، وبرامج زيارة للأفراد والأسر والمجموعات، والتنسيق مع شركات السياحة.</p></article></div></div></section>
-<section class="section project-film" id="project-film"><div class="container"><div class="section-head center"><div class="kicker">THE FULL STORY</div><h2>اكتشف مشروع The Frame</h2><p>الفيلم الكامل الذي يقدم تصور المشروع بصوته ومشاهده.</p></div><div class="film-frame"><video controls preload="metadata" poster="assets/project-location.jpg"><source src="assets/فيديو المشروع الكامل.mp4" type="video/mp4">عذرًا، لا يدعم متصفحك تشغيل الفيديو.</video></div></div></section>
-<section class="section light" id="location"><div class="container location-grid"><div class="reveal"><div class="kicker">PROJECT LOCATION</div><h2>هنا تبدأ الحكاية</h2><p>الموقع المقترح للمشروع في برج العرب الجديدة – الإسكندرية، على أرض فضاء مقترحة لإقامة المشروع من البداية. تعرض الصورة المرفقة تصورًا لموقع الأرض ومحيطها، ويمكن فتح رابط الموقع الجغرافي عبر الزر أدناه.</p><div class="location-meta"><span class="pill">برج العرب الجديدة</span><span class="pill">الإسكندرية – مصر</span><span class="pill">موقع مقترح للمشروع</span></div><a class="btn" href="https://goo.gl/maps/ABBsTdVJtiWtQUEw6?g_st=ac" target="_blank" rel="noopener">افتح الموقع على خرائط Google ↗</a><p style="font-size:12px;margin-top:16px">الصورة توضيحية وفق المادة المقدمة للمشروع، وليست مستندًا مساحيًا أو إثباتًا لملكية الأرض أو تخصيصها.</p></div><div class="reveal"><img class="location-image" src="assets/project-location.jpg" alt="الصورة التوضيحية لموقع مشروع The Frame في برج العرب الجديدة"></div></div></section>
-<section class="section" id="survey"><div class="container"><div class="section-head center"><div class="kicker">YOUR VOICE MATTERS</div><h2>شاركنا رأيك</h2><p>يساعدنا استطلاع الرأي على التعرف إلى اهتمامات الجمهور وتوقعاته تجاه مشروع The Frame.</p></div><div class="survey-wrap"><div class="survey-aside"><div class="kicker">استطلاع الرأي</div><h3>كن جزءًا من تطوير الفكرة</h3><p>ندعوك إلى المشاركة في الاستبيان والإجابة عن الأسئلة المتعلقة بفكرة المشروع ومدى اهتمامك بزيارته والعناصر التي تجذبك إليه.</p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfu8Mhtvc-OOzpJtYqM-aES5v2OHvcWdR1Oy80rHPwVj3csnw/viewform" target="_blank" rel="noopener">فتح الاستبيان في نافذة جديدة ↗</a></div><div class="form-box"><iframe title="استطلاع الرأي حول مشروع The Frame" src="https://docs.google.com/forms/d/e/1FAIpQLSfu8Mhtvc-OOzpJtYqM-aES5v2OHvcWdR1Oy80rHPwVj3csnw/viewform?embedded=true" loading="lazy">جارٍ تحميل الاستبيان…</iframe></div></div></div></section>
-</main><footer class="footer"><div class="container footer-inner"><a class="brand" href="#home">The Frame</a><span>حيث تلتقي السياحة بالتراث السينمائي المصري.</span><a href="#home">العودة إلى الأعلى ↑</a></div></footer>
-<script>
-// Keep only one service open at a time; pause videos when a service is closed.
-document.querySelectorAll('.service').forEach(item=>{item.addEventListener('toggle',()=>{if(item.open){document.querySelectorAll('.service').forEach(other=>{if(other!==item)other.open=false})}else{item.querySelectorAll('video').forEach(v=>v.pause())}})});
-// Pause the introductory film when it leaves the viewport to save bandwidth.
-const intro=document.querySelector('.hero video');if('IntersectionObserver'in window){new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){intro.play().catch(()=>{})}else intro.pause()}),{threshold:.15}).observe(intro)}
-const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-</script></body></html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#07172b">
+    <meta name="description" content="The Frame — وجهة سياحية وثقافية وترفيهية تحتفي بالتراث السينمائي المصري.">
+    <title>The Frame | حيث تتحول السينما المصرية إلى تجربة</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <a class="brand" href="#home">The Frame<small>TOURISM · ENTERTAINMENT ·
+                    CINEMA</small></a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+          aria-controls="site-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-menu" id="site-navigation">
+          <nav class="navlinks" aria-label="التنقل الرئيسي">
+            <a href="#about">عن المشروع</a>
+            <a href="#services">الخدمات</a>
+            <a href="#location">الموقع</a>
+            <a href="#survey">استطلاع الرأي</a>
+          </nav>
+          <a class="nav-cta" href="#services">اكتشف التجربة</a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <video autoplay muted loop playsinline preload="metadata"
+                poster="assets/project-location.jpg">
+          <source src="assets/فيديو تعريفي.mp4" type="video/mp4">
+        </video>
+        <div class="container hero-content">
+          <div class="eyebrow">وجهة تحتفي بذاكرة السينما المصرية</div>
+          <h1>كل حكاية لها<br><span>إطارها الخاص</span></h1>
+          <p>ادخل إلى عالم تتحول فيه السينما المصرية من مشاهد على الشاشة إلى تجربة ثقافية وفنية وترفيهية يعيشها
+                    الزائر بكل تفاصيلها.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#services">استكشف الخدمات</a>
+            <a class="btn-outline"
+                        href="#project-film">شاهد الفيلم الكامل</a>
+          </div>
+        </div>
+        <div class="scrollhint">اكتشف الحكاية ↓</div>
+      </section>
+      <section class="section" id="about">
+        <div class="container intro-grid">
+          <div class="intro-copy reveal">
+            <div class="kicker">THE IDEA</div>
+            <h2>حين تصبح السينما وجهةً سياحية</h2>
+            <p>تقوم فكرة مشروع <b>The Frame</b> على إنشاء وجهة سياحية وترفيهية وثقافية متكاملة في مصر، توظّف
+                        التراث السينمائي المصري بوصفه أحد عناصر الجذب السياحي والثقافي، وتحوله إلى تجربة تفاعلية تعكس
+                        الهوية الحضارية والفنية لمصر.</p>
+            <p>يعتمد المشروع على مناطق وبيئات مستوحاة من عوالم السينما المصرية ومراحل تطورها، من خلال شوارع
+                        وميادين وديكورات تحاكي فترات تاريخية واجتماعية مختلفة، إلى جانب مرافق وأنشطة تجمع بين المعرفة
+                        والإبداع والترفيه.</p>
+            <div class="quote">ليست السينما مجرد حكايات نشاهدها؛ بل ذاكرة نعيشها وتجربة نصنعها.</div>
+          </div>
+          <div class="reveal">
+            <div class="stat-card">
+              <div class="kicker">THE FRAME EXPERIENCE</div><strong>9</strong><span>خدمات وتجارب رئيسية</span>
+              <div class="stat-row">
+                <div class="stat-mini"><b>ثقافة</b><span>حفظ التراث السينمائي</span></div>
+                <div class="stat-mini"><b>فن</b><span>إبداع ومواهب</span></div>
+                <div class="stat-mini"><b>ترفيه</b><span>تجارب تفاعلية</span></div>
+                <div class="stat-mini"><b>سياحة</b><span>منتج سياحي متنوع</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section light" id="services">
+        <div class="container">
+          <div class="section-head center">
+            <div class="kicker">DISCOVER OUR WORLD</div>
+            <h2>تجارب صُممت لتُعاش</h2>
+            <p>اختر إحدى الخدمات لعرض نبذتها ومشاهدة الفيديو الخاص بها. جميع الأوصاف مستندة إلى سكربت المشروع.
+                    </p>
+          </div>
+          <div class="services-grid">
+            <details class="service">
+              <summary><span class="num">01</span><span class="service-title">المتحف السينمائي
+                                المصري</span><span class="plus">＋</span></summary>
+              <div class="service-body">
+                <p>يهدف المتحف إلى توثيق تاريخ السينما المصرية والحفاظ على مقتنياتها الفنية، من خلال أقسام
+                                تتيح للزوار التعرف على تاريخ الأفلام والفنانين وكواليس صناعة السينما. ويضم ملبوسات
+                                وأزياء الفنانين والمغنين، ومقتنيات أشهر الأفلام والمسلسلات، والبوسترات والصحف والمجلات،
+                                وغرفة لكواليس الأفلام، وركنًا لذكريات الفنانين.</p>
+                <div class="video-label">فيديو تجربة المتحف</div>
+                <video controls preload="metadata">
+                  <source src="assets/متحف السينما.mp4" type="video/mp4">
+                </video>
+              </div>
+            </details>
+            <details class="service">
+              <summary><span class="num">02</span><span class="service-title">شارع النجوم</span><span
+                                class="plus">＋</span></summary>
+              <div class="service-body">
+                <p>يخصص الشارع لتكريم أبرز نجوم السينما المصرية من خلال تماثيل لشخصيات الفنانين، تحيط بها
+                                حواجز زجاجية للحفاظ عليها وإبرازها بصورة جمالية. ويوضع أسفل كل تمثال لوح تعريفي يتضمن
+                                اسم الفنان ونبذة عن حياته وأهم أعماله، إلى جانب رمز استجابة سريعة يتيح للزوار الاطلاع
+                                على معلومات وصور إضافية عن مسيرته الفنية.</p>
+                <div class="video-label">فيديو تجربة شارع النجوم</div>
+                <video controls preload="metadata">
+                  <source src="assets/شارع النجوم.mp4" type="video/mp4">
+                </video>
+              </div>
+            </details>
+            <details class="service">
+              <summary><span class="num">03</span><span class="service-title">منطقة الطعام والمأكولات
+                                المصرية</span><span class="plus">＋</span></summary>
+              <div class="service-body">
+                <p>تضم المنطقة منافذ متنوعة تعكس ثراء المطبخ المصري، وتشمل عربات طعام متنقلة تقدم أصنافًا من
+                                مختلف المحافظات، ومساحات مفتوحة لتناول الطعام بإطلالة على الأنشطة والعروض، ومقاهي
+                                بتصميمات مستوحاة من الأفلام المصرية القديمة، ومطاعم تقدم الأكلات الشعبية والتراثية.</p>
+                <div class="video-label">فيديو منطقة الطعام</div>
+                <video controls preload="metadata">
+                  <source src="assets/منطقه الطعام.mp4" type="video/mp4">
+                </video>
+              </div>
+            </details>
+            <details class="service">
+              <summary><span class="num">04</span><span class="service-title">منطقة الأطفال</span><span
+                                class="plus">＋</span></summary>
+              <div class="service-body">
+                <p>تقدم المنطقة أنشطة ترفيهية وتعليمية تساعد الأطفال على اكتشاف عالم السينما والفنون وتنمية
+                                قدراتهم الإبداعية، وتشمل استوديو للرسوم المتحركة، ومسرحًا للعرائس، وركنًا للتمثيل، وورشة
+                                للرسم والتلوين، ومسرحًا للظلال يقدم حكايات مستوحاة من القصص المصرية والتراث الشعبي.</p>
+                <div class="video-label">فيديو منطقة الأطفال</div>
+                <video controls preload="metadata">
+                  <source src="assets/منطقه الاطفال.mp4" type="video/mp4">
+                </video>
+              </div>
+            </details>
+            <details class="service">
+              <summary><span class="num">05</span><span class="service-title">المسرح الرقمي</span><span
+                                class="plus">＋</span></summary>
+              <div class="service-body">
+                <p>يقدم المسرح الرقمي تجارب مشاهدة حديثة تعتمد على تقنيات العرض والمؤثرات التفاعلية، ويشمل
+                                مسرح القبة الرقمية الذي يعرض مشاهد محيطية بزاوية 360 درجة، وتجربة سينمائية تفاعلية تعتمد
+                                على مقاعد متحركة ومؤثرات حسية متزامنة مع أحداث العرض.</p>
+                <div class="video-label">فيديو المسرح الرقمي</div>
+                <video controls preload="metadata">
+                  <source src="assets/السينما الرقميه.mp4" type="video/mp4">
+                </video>
+              </div>
+            </details>
+            <details class="service">
+              <summary><span class="num">06</span><span class="service-title">معارض الفنانين والورش
+                                الفنية</span><span class="plus">＋</span></summary>
+              <div class="service-body">
+                <p>توفر هذه المنطقة مساحات لعرض الأعمال الفنية وتنمية المهارات الإبداعية من خلال ورش الرسم
+                                والتصميم المستوحاة من الأفلام والشخصيات المصرية، وورش صناعة الديكور السينمائي، وورش
+                                تعليم التصوير والإخراج، وورش تصميم الملابس والمكياج السينمائي.</p>
+                <div class="video-label">فيديو المعارض والورش الفنية</div>
+                <video controls
+                                preload="metadata">
+                  <source src="assets/الورش.mp4" type="video/mp4">
+                </video>
+              </div>
+            </details>
+            <details class="service">
+              <summary><span class="num">07</span><span class="service-title">متجر الهدايا والتذكارات
+                                السينمائية</span><span class="plus">＋</span></summary>
+              <div class="service-body">
+                <p>يقدم المتجر منتجات وهدايا مستوحاة من تاريخ السينما المصرية وأشهر أفلامها ونجومها، مثل
+                                المجسمات الصغيرة للفنانين والميداليات والصور والبوسترات السينمائية، إلى جانب منتجات
+                                تذكارية تحمل تصميمات مستوحاة من الأفلام المصرية.</p>
+                <div class="video-label">فيديو متجر الهدايا</div>
+                <video controls preload="metadata">
+                  <source src="assets/متجر الهدايا.mp4" type="video/mp4">
+                </video>
+              </div>
+            </details>
+            <details class="service">
+              <summary><span class="num">08</span><span class="service-title">سينما الهواء الطلق</span><span
+                                class="plus">＋</span></summary>
+              <div class="service-body">
+                <p>توفر السينما مساحة مفتوحة لمشاهدة الأفلام تحت السماء من خلال شاشة عرض كبيرة ومقاعد مريحة،
+                                مع إمكانية تنظيم عروض ليلية للأفلام المصرية الكلاسيكية والحديثة، في تجربة تجمع بين الفن
+                                والترفيه والأجواء المفتوحة.</p>
+                <div class="video-label">فيديو سينما الهواء الطلق</div>
+                <video controls preload="metadata">
+                  <source src="assets/السينما المفتوحه.mp4" type="video/mp4">
+                </video>
+              </div>
+            </details>
+            <details class="service">
+              <summary><span class="num">09</span><span class="service-title">قطار الحكايات</span><span
+                                class="plus">＋</span></summary>
+              <div class="service-body">
+                <p>يعد قطار الحكايات تجربة ترفيهية تفاعلية يصطحب الزوار في رحلة داخل ممرات وكهوف مصممة
+                                سينمائيًا، تعرض مشاهد شهيرة من الأفلام والمسلسلات المصرية القديمة والحديثة، باستخدام
+                                المجسمات والديكورات والمؤثرات الصوتية والبصرية لإعادة تجسيد أجواء تلك المشاهد.</p>
+                <div class="video-label">فيديو قطار الحكايات</div>
+                <video controls preload="metadata">
+                  <source src="assets/قطار الحكايات.mp4" type="video/mp4">
+                </video>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="feature-band">
+        <div class="container">
+          <div class="section-head">
+            <div class="kicker">MORE THAN ENTERTAINMENT</div>
+            <h2>تجربة متكاملة تراعي الزائر</h2>
+            <p>يتضمن التصور مجموعة من التسهيلات المقترحة لدعم سهولة الزيارة وراحة الزوار.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature">
+              <div class="symbol">✦</div>
+              <h3>سهولة الوصول والتنقل</h3>
+              <p>مداخل ومخارج واضحة، ومواقف للسيارات والحافلات، وممرات داخلية ولوحات إرشادية.</p>
+            </article>
+            <article class="feature">
+              <div class="symbol">✧</div>
+              <h3>إتاحة وراحة</h3>
+              <p>منحدرات وممرات مناسبة، ودورات مياه مهيأة، وأماكن جلوس واستراحة ومرافق للأمهات والأطفال.</p>
+            </article>
+            <article class="feature">
+              <div class="symbol">◈</div>
+              <h3>خدمات إرشادية وتقنية</h3>
+              <p>مكتب استقبال وخرائط ومرشدون، ومعلومات بلغات متعددة، ورموز QR وشاشات إلكترونية.</p>
+            </article>
+            <article class="feature">
+              <div class="symbol">◇</div>
+              <h3>الحجز والدفع</h3>
+              <p>تصور لإتاحة حجز التذاكر والعروض إلكترونيًا، ووسائل دفع متنوعة وباقات تجمع أكثر من نشاط.</p>
+            </article>
+            <article class="feature">
+              <div class="symbol">✧</div>
+              <h3>الأمن والسلامة</h3>
+              <p>أفراد أمن، ونقاط إسعافات أولية، وأنظمة مراقبة، ولوحات لتعليمات السلامة ومخارج الطوارئ.</p>
+            </article>
+            <article class="feature">
+              <div class="symbol">✦</div>
+              <h3>المجموعات السياحية</h3>
+              <p>تنظيم استقبال المجموعات، وبرامج زيارة للأفراد والأسر والمجموعات، والتنسيق مع شركات السياحة.
+                        </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section project-film" id="project-film">
+        <div class="container">
+          <div class="section-head center">
+            <div class="kicker">THE FULL STORY</div>
+            <h2>اكتشف مشروع The Frame</h2>
+            <p>الفيلم الكامل الذي يقدم تصور المشروع بصوته ومشاهده.</p>
+          </div>
+          <div class="film-frame">
+            <video controls preload="metadata" poster="assets/project-location.jpg">
+              <source src="assets/فيديو المشروع الكامل.mp4" type="video/mp4">عذرًا، لا يدعم متصفحك تشغيل
+                        الفيديو.
+                    </video>
+          </div>
+        </div>
+      </section>
+      <section class="section light" id="location">
+        <div class="container location-grid">
+          <div class="reveal">
+            <div class="kicker">PROJECT LOCATION</div>
+            <h2>هنا تبدأ الحكاية</h2>
+            <p>الموقع المقترح للمشروع في برج العرب الجديدة – الإسكندرية، على أرض فضاء مقترحة لإقامة المشروع من
+                        البداية. تعرض الصورة المرفقة تصورًا لموقع الأرض ومحيطها، ويمكن فتح رابط الموقع الجغرافي عبر الزر
+                        أدناه.</p>
+            <div class="location-meta"><span class="pill">برج العرب الجديدة</span><span class="pill">الإسكندرية
+                            – مصر</span><span class="pill">موقع مقترح للمشروع</span></div>
+            <a class="btn"
+                        href="https://goo.gl/maps/ABBsTdVJtiWtQUEw6?g_st=ac" target="_blank" rel="noopener">افتح الموقع
+                        على خرائط Google ↗</a>
+            <p style="font-size:12px;margin-top:16px">الصورة توضيحية وفق المادة المقدمة للمشروع، وليست مستندًا
+                        مساحيًا أو إثباتًا لملكية الأرض أو تخصيصها.</p>
+          </div>
+          <div class="reveal">
+            <img class="location-image" src="assets/project-location.jpg"
+                        alt="الصورة التوضيحية لموقع مشروع The Frame في برج العرب الجديدة">
+          </div>
+        </div>
+      </section>
+      <section class="section" id="survey">
+        <div class="container">
+          <div class="section-head center">
+            <div class="kicker">YOUR VOICE MATTERS</div>
+            <h2>شاركنا رأيك</h2>
+            <p>يساعدنا استطلاع الرأي على التعرف إلى اهتمامات الجمهور وتوقعاته تجاه مشروع The Frame.</p>
+          </div>
+          <div class="survey-wrap">
+            <div class="survey-aside">
+              <div class="kicker">استطلاع الرأي</div>
+              <h3>كن جزءًا من تطوير الفكرة</h3>
+              <p>ندعوك إلى المشاركة في الاستبيان والإجابة عن الأسئلة المتعلقة بفكرة المشروع ومدى اهتمامك
+                            بزيارته والعناصر التي تجذبك إليه.</p>
+              <a class="btn"
+                            href="https://docs.google.com/forms/d/e/1FAIpQLSfu8Mhtvc-OOzpJtYqM-aES5v2OHvcWdR1Oy80rHPwVj3csnw/viewform"
+                            target="_blank" rel="noopener">فتح الاستبيان في نافذة جديدة ↗</a>
+            </div>
+            <div class="form-box">
+              <iframe title="استطلاع الرأي حول مشروع The Frame"
+                            src="https://docs.google.com/forms/d/e/1FAIpQLSfu8Mhtvc-OOzpJtYqM-aES5v2OHvcWdR1Oy80rHPwVj3csnw/viewform?embedded=true"
+                            loading="lazy">جارٍ تحميل الاستبيان…</iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="#home">The Frame</a><span>حيث تلتقي السياحة بالتراث
+                السينمائي المصري.</span>
+      </div>
+    </footer>
+    <a class="back-to-top" href="#home" aria-label="العودة إلى الأعلى" aria-hidden="true">
+      <span aria-hidden="true">↑</span>
+    </a>
+    <script src="script.js" defer></script>
+  </body>
+</html>
